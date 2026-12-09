@@ -2,23 +2,27 @@
   "runs": [
     {
       "iteration": 1,
-      "seed": 2548689827,
-      "is_bug": false,
-      "bugs": [],
+      "seed": 2861172342,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
       "passed_tests": 1,
-      "failed_tests": 0
+      "failed_tests": 1
     },
     {
       "iteration": 2,
-      "seed": 3954122318,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 2,
-      "failed_tests": 0
+      "seed": 2110151208,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
     },
     {
       "iteration": 3,
-      "seed": 4267894799,
+      "seed": 919963458,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -28,7 +32,7 @@
     },
     {
       "iteration": 4,
-      "seed": 2210169333,
+      "seed": 2195837091,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -36,7 +40,7 @@
     },
     {
       "iteration": 5,
-      "seed": 287290091,
+      "seed": 604313511,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -46,23 +50,27 @@
     },
     {
       "iteration": 6,
-      "seed": 3377453949,
-      "is_bug": false,
-      "bugs": [],
+      "seed": 2747649370,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
       "passed_tests": 1,
-      "failed_tests": 0
+      "failed_tests": 1
     },
     {
       "iteration": 7,
-      "seed": 2501682249,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 2,
-      "failed_tests": 0
+      "seed": 2573795265,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
     },
     {
       "iteration": 8,
-      "seed": 3971018120,
+      "seed": 3891048423,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -72,23 +80,27 @@
     },
     {
       "iteration": 9,
-      "seed": 32575810,
-      "is_bug": false,
-      "bugs": [],
+      "seed": 2148426785,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
       "passed_tests": 1,
-      "failed_tests": 0
+      "failed_tests": 1
     },
     {
       "iteration": 10,
-      "seed": 2092728029,
-      "is_bug": false,
-      "bugs": [],
+      "seed": 1063456899,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
       "passed_tests": 1,
-      "failed_tests": 0
+      "failed_tests": 1
     },
     {
       "iteration": 11,
-      "seed": 235407614,
+      "seed": 308716635,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -96,15 +108,7 @@
     },
     {
       "iteration": 12,
-      "seed": 836950750,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 13,
-      "seed": 2090123857,
+      "seed": 2759933286,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -113,48 +117,60 @@
       "failed_tests": 1
     },
     {
-      "iteration": 14,
-      "seed": 3479638854,
+      "iteration": 13,
+      "seed": 413240919,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
       "failed_tests": 0
+    },
+    {
+      "iteration": 14,
+      "seed": 3024290466,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
     },
     {
       "iteration": 15,
-      "seed": 1517453158,
-      "is_bug": false,
-      "bugs": [],
+      "seed": 1761546864,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
       "passed_tests": 1,
-      "failed_tests": 0
+      "failed_tests": 1
     },
     {
       "iteration": 16,
-      "seed": 3039665395,
+      "seed": 2635261094,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 1,
+      "passed_tests": 2,
       "failed_tests": 0
     },
     {
       "iteration": 17,
-      "seed": 1186541927,
+      "seed": 474282001,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 2,
+      "passed_tests": 1,
       "failed_tests": 0
     },
     {
       "iteration": 18,
-      "seed": 5016662,
+      "seed": 2607759649,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 2,
+      "passed_tests": 1,
       "failed_tests": 0
     },
     {
       "iteration": 19,
-      "seed": 1179238537,
+      "seed": 1676587708,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 2,
@@ -162,7 +178,7 @@
     },
     {
       "iteration": 20,
-      "seed": 2859470144,
+      "seed": 1429605642,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -170,7 +186,15 @@
     },
     {
       "iteration": 21,
-      "seed": 1923932508,
+      "seed": 3514665497,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 1,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 22,
+      "seed": 1467324293,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -179,16 +203,8 @@
       "failed_tests": 1
     },
     {
-      "iteration": 22,
-      "seed": 3557843614,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
       "iteration": 23,
-      "seed": 914031924,
+      "seed": 1001853856,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -198,15 +214,15 @@
     },
     {
       "iteration": 24,
-      "seed": 802515340,
+      "seed": 4042124875,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 1,
+      "passed_tests": 2,
       "failed_tests": 0
     },
     {
       "iteration": 25,
-      "seed": 1181484375,
+      "seed": 826091243,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -216,15 +232,7 @@
     },
     {
       "iteration": 26,
-      "seed": 319183496,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 2,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 27,
-      "seed": 2572710400,
+      "seed": 2973364145,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -233,8 +241,16 @@
       "failed_tests": 1
     },
     {
+      "iteration": 27,
+      "seed": 1576196165,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 2,
+      "failed_tests": 0
+    },
+    {
       "iteration": 28,
-      "seed": 713691419,
+      "seed": 539084,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -242,7 +258,7 @@
     },
     {
       "iteration": 29,
-      "seed": 2797495460,
+      "seed": 1620989907,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -250,15 +266,23 @@
     },
     {
       "iteration": 30,
-      "seed": 2698180683,
+      "seed": 621024809,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 1,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 31,
+      "seed": 2297308618,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 2,
       "failed_tests": 0
     },
     {
-      "iteration": 31,
-      "seed": 1637825207,
+      "iteration": 32,
+      "seed": 767598446,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -267,16 +291,8 @@
       "failed_tests": 1
     },
     {
-      "iteration": 32,
-      "seed": 1784416522,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 2,
-      "failed_tests": 0
-    },
-    {
       "iteration": 33,
-      "seed": 139638376,
+      "seed": 3653952302,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -286,57 +302,23 @@
     },
     {
       "iteration": 34,
-      "seed": 283448314,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 35,
-      "seed": 3995133220,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
-      "passed_tests": 1,
-      "failed_tests": 1
-    },
-    {
-      "iteration": 36,
-      "seed": 1396155018,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 37,
-      "seed": 392779490,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 38,
-      "seed": 2791796032,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 39,
-      "seed": 1035016278,
+      "seed": 2146071981,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 2,
       "failed_tests": 0
     },
     {
-      "iteration": 40,
-      "seed": 3347158438,
+      "iteration": 35,
+      "seed": 1807054513,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 2,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 36,
+      "seed": 1083099419,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -345,8 +327,44 @@
       "failed_tests": 1
     },
     {
+      "iteration": 37,
+      "seed": 408306631,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 2,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 38,
+      "seed": 743461142,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
+    },
+    {
+      "iteration": 39,
+      "seed": 2617629044,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
+    },
+    {
+      "iteration": 40,
+      "seed": 3453176459,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 1,
+      "failed_tests": 0
+    },
+    {
       "iteration": 41,
-      "seed": 3249346910,
+      "seed": 1178325639,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -354,7 +372,7 @@
     },
     {
       "iteration": 42,
-      "seed": 3707125791,
+      "seed": 1923147300,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -362,25 +380,23 @@
     },
     {
       "iteration": 43,
-      "seed": 2711143586,
+      "seed": 3876404288,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 2,
+      "passed_tests": 1,
       "failed_tests": 0
     },
     {
       "iteration": 44,
-      "seed": 1310076771,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
+      "seed": 1085986631,
+      "is_bug": false,
+      "bugs": [],
       "passed_tests": 1,
-      "failed_tests": 1
+      "failed_tests": 0
     },
     {
       "iteration": 45,
-      "seed": 1193225165,
+      "seed": 2223183966,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -390,7 +406,7 @@
     },
     {
       "iteration": 46,
-      "seed": 141342520,
+      "seed": 4102544814,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -400,35 +416,33 @@
     },
     {
       "iteration": 47,
-      "seed": 594885767,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
-      "passed_tests": 1,
-      "failed_tests": 1
-    },
-    {
-      "iteration": 48,
-      "seed": 820296753,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
-      "passed_tests": 1,
-      "failed_tests": 1
-    },
-    {
-      "iteration": 49,
-      "seed": 3774801878,
+      "seed": 247633156,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
       "failed_tests": 0
     },
     {
+      "iteration": 48,
+      "seed": 3497527573,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 2,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 49,
+      "seed": 2305607970,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
+    },
+    {
       "iteration": 50,
-      "seed": 2195874038,
+      "seed": 14436848,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -436,7 +450,7 @@
     },
     {
       "iteration": 51,
-      "seed": 1166326536,
+      "seed": 2720040686,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 2,
@@ -444,23 +458,25 @@
     },
     {
       "iteration": 52,
-      "seed": 2001996124,
-      "is_bug": false,
-      "bugs": [],
+      "seed": 3971892941,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
       "passed_tests": 1,
-      "failed_tests": 0
+      "failed_tests": 1
     },
     {
       "iteration": 53,
-      "seed": 1552407504,
+      "seed": 924481179,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 1,
+      "passed_tests": 2,
       "failed_tests": 0
     },
     {
       "iteration": 54,
-      "seed": 2137107659,
+      "seed": 4000909704,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -470,7 +486,7 @@
     },
     {
       "iteration": 55,
-      "seed": 782858325,
+      "seed": 1972534051,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 2,
@@ -478,17 +494,15 @@
     },
     {
       "iteration": 56,
-      "seed": 918681960,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
+      "seed": 2373566395,
+      "is_bug": false,
+      "bugs": [],
       "passed_tests": 1,
-      "failed_tests": 1
+      "failed_tests": 0
     },
     {
       "iteration": 57,
-      "seed": 1564435889,
+      "seed": 3954621350,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -496,7 +510,7 @@
     },
     {
       "iteration": 58,
-      "seed": 3054198415,
+      "seed": 1471658289,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 2,
@@ -504,7 +518,7 @@
     },
     {
       "iteration": 59,
-      "seed": 3099737960,
+      "seed": 2372866520,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -514,35 +528,31 @@
     },
     {
       "iteration": 60,
-      "seed": 847264649,
+      "seed": 3982932330,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 2,
+      "passed_tests": 1,
       "failed_tests": 0
     },
     {
       "iteration": 61,
-      "seed": 3831695997,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
+      "seed": 3674723134,
+      "is_bug": false,
+      "bugs": [],
       "passed_tests": 1,
-      "failed_tests": 1
+      "failed_tests": 0
     },
     {
       "iteration": 62,
-      "seed": 1177222385,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
+      "seed": 4139770669,
+      "is_bug": false,
+      "bugs": [],
       "passed_tests": 1,
-      "failed_tests": 1
+      "failed_tests": 0
     },
     {
       "iteration": 63,
-      "seed": 216997227,
+      "seed": 2172439430,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
@@ -550,41 +560,25 @@
     },
     {
       "iteration": 64,
-      "seed": 712410690,
-      "is_bug": false,
-      "bugs": [],
+      "seed": 141041937,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
       "passed_tests": 1,
-      "failed_tests": 0
+      "failed_tests": 1
     },
     {
       "iteration": 65,
-      "seed": 2433556435,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
-      "passed_tests": 1,
-      "failed_tests": 1
+      "seed": 1708408227,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 2,
+      "failed_tests": 0
     },
     {
       "iteration": 66,
-      "seed": 3076831948,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 2,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 67,
-      "seed": 1146718456,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 68,
-      "seed": 30876771,
+      "seed": 2374386823,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -593,34 +587,50 @@
       "failed_tests": 1
     },
     {
-      "iteration": 69,
-      "seed": 3759271914,
+      "iteration": 67,
+      "seed": 605172895,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
+    },
+    {
+      "iteration": 68,
+      "seed": 2851063805,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 2,
+      "passed_tests": 1,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 69,
+      "seed": 437867141,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 1,
       "failed_tests": 0
     },
     {
       "iteration": 70,
-      "seed": 3494957247,
-      "is_bug": true,
-      "bugs": [
-        "Reentrancy"
-      ],
+      "seed": 4067166466,
+      "is_bug": false,
+      "bugs": [],
       "passed_tests": 1,
-      "failed_tests": 1
+      "failed_tests": 0
     },
     {
       "iteration": 71,
-      "seed": 1981281258,
+      "seed": 1774470829,
       "is_bug": false,
       "bugs": [],
-      "passed_tests": 2,
+      "passed_tests": 1,
       "failed_tests": 0
     },
     {
       "iteration": 72,
-      "seed": 1337860733,
+      "seed": 1863400077,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -630,7 +640,7 @@
     },
     {
       "iteration": 73,
-      "seed": 867221680,
+      "seed": 3350944285,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -640,31 +650,7 @@
     },
     {
       "iteration": 74,
-      "seed": 1364597830,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 2,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 75,
-      "seed": 163204004,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 76,
-      "seed": 2504435756,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 1,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 77,
-      "seed": 2925956261,
+      "seed": 1045323820,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -673,24 +659,50 @@
       "failed_tests": 1
     },
     {
-      "iteration": 78,
-      "seed": 3617128687,
-      "is_bug": false,
-      "bugs": [],
-      "passed_tests": 2,
-      "failed_tests": 0
-    },
-    {
-      "iteration": 79,
-      "seed": 1314999965,
+      "iteration": 75,
+      "seed": 504005234,
       "is_bug": false,
       "bugs": [],
       "passed_tests": 1,
       "failed_tests": 0
     },
     {
+      "iteration": 76,
+      "seed": 3816226334,
+      "is_bug": true,
+      "bugs": [
+        "Reentrancy"
+      ],
+      "passed_tests": 1,
+      "failed_tests": 1
+    },
+    {
+      "iteration": 77,
+      "seed": 2854578294,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 2,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 78,
+      "seed": 3265594518,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 1,
+      "failed_tests": 0
+    },
+    {
+      "iteration": 79,
+      "seed": 3973059088,
+      "is_bug": false,
+      "bugs": [],
+      "passed_tests": 2,
+      "failed_tests": 0
+    },
+    {
       "iteration": 80,
-      "seed": 2301752593,
+      "seed": 2065036552,
       "is_bug": true,
       "bugs": [
         "Reentrancy"
@@ -699,7 +711,7 @@
       "failed_tests": 1
     }
   ],
-  "total_bugs": 29,
-  "start": "2026-12-08T17:42:44.204695",
-  "end": "2026-12-08T17:44:10.432689"
+  "total_bugs": 35,
+  "start": "2026-12-09T03:15:52.660676",
+  "end": "2026-12-09T03:17:40.367626"
 }
